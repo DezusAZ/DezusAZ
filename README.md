@@ -36,6 +36,24 @@ I build **security tools that live on real hardware**: ESP32 firmware that picks
 <tr>
 <td width="50%" valign="top">
 
+### 🛡️ [secure-share-stack](https://github.com/DezusAZ/secure-share-stack)
+A hardened, internet-facing file drop. Pingvin Share sits behind a two-door nginx (every login/admin path 404s to the public), Tailscale Funnel, and iptables jails that cut each container off from the LAN, the tailnet and the host. Ships with a full threat-model doc.
+
+`Docker` `nginx` `Tailscale` `iptables` `Threat model`
+
+</td>
+<td width="50%" valign="top">
+
+### 📡 [BLESNc2](https://github.com/DezusAZ/blesnc2)
+A zero-install, browser-based command center for the **InfiShark BLEShark Nano** RF multitool. The page speaks the device's binary protocol straight over **Web Serial** — Wi-Fi/BLE scanning, GATT explorer, IR, HID. A byte-for-byte protocol port with a 25-test suite.
+
+`JavaScript` `Web Serial` `BLE` `Wi-Fi` `RF` · **[Live →](https://dzaz.tech/blesnc2/)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🐦 [CrowWatch](https://github.com/DezusAZ/CrowWatch)
 Detects surveillance devices on a 4" ESP32-S3 touch panel. Listens on 2.4 GHz for **Flock Safety cameras, body cams, recording glasses, skimmers, AirTags, drones and ALPRs**. I did the port to the 480×480 ST7701 panel and added rotation and a TX self-test.
 
@@ -113,6 +131,7 @@ A web front-end for the **Ubertooth One**, so you can run Bluetooth recon from a
 - **[muse-gadget-sdk](https://github.com/DezusAZ/muse-gadget-sdk)**: Muse gadget SDK with board support I added for the Wired Hatters **Banshee (ESP32-C5)**.
 - **[Baby Radar](https://github.com/DezusAZ/Wio-Tracker-L1-Pro-with-heltec-v3-baby-radar)**: an RD-03D mmWave radar on a Heltec V3, with a Wio Tracker L1 Pro handheld, ported to **US 915 MHz**.
 - **[hbp0_ragnar](https://github.com/DezusAZ/hbp0_ragnar)**: headless Ragnar for the Hackberry Pi Zero and other ARM boards without e-paper.
+- **[ESP32-Plane-Radar-AMOLED](https://github.com/DezusAZ/ESP32-Plane-Radar-AMOLED)**: my AMOLED port (CO5300 driver + HUD) of MatixYo's ADS-B plane radar, for the LilyGO T-Display S3 AMOLED.
 
 </details>
 
